@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BookingSystem>
+    <Users>
+        <User>
+            <username>Иван Петров</username>
+            <email>ivan@example.ru</email>
+            <payment_method method_name="Кредитная карта"/>
+        </User>
+        <User>
+            <username>Артём</username>
+            <email>artem@exaple.com</email>
+            <payment_method method_name="Наличные"/>
+        </User>
+    </Users>
+    <Properties>
+        <Property>
+            <address>Москва, Красная площадь, дом 1</address>
+            <daily_rate>3000.0</daily_rate>
+        </Property>
+    </Properties>
+    <Bookings>
+        <Booking>
+            <user_username>Иван Петров</user_username>
+            <property_address>Москва, Красная площадь, дом 1</property_address>
+            <check_in>2025-01-01T00:00:00</check_in>
+            <check_out>2025-02-02T00:00:00</check_out>
+            <total_cost>96000.0</total_cost>
+        </Booking>
+    </Bookings>
+</BookingSystem>

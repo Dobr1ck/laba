@@ -1,0 +1,33 @@
+{
+    "users": [
+        {
+            "username": "Иван Петров",
+            "email": "ivan@example.ru",
+            "payment_method": {
+                "method_name": "Кредитная карта"
+            }
+        },
+        {
+            "username": "Артём",
+            "email": "artem@exaple.com",
+            "payment_method": {
+                "method_name": "Наличные"
+            }
+        }
+    ],
+    "properties": [
+        {
+            "address": "Москва, Красная площадь, дом 1",
+            "daily_rate": 3000.0
+        }
+    ],
+    "bookings": [
+        {
+            "user_username": "Иван Петров",
+            "property_address": "Москва, Красная площадь, дом 1",
+            "check_in": "2025-01-01T00:00:00",
+            "check_out": "2025-02-02T00:00:00",
+            "total_cost": 96000.0
+        }
+    ]
+}
